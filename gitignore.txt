@@ -1,0 +1,15 @@
+# Your Neo4j login (copy config.example.txt to config.txt)
+config.txt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Course brief
+*.pdf
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
